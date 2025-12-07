@@ -1,0 +1,10 @@
+name: distribution-list-app
+title:
+username: emmanueldogbey
+account: emmanueldogbey
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16257927
+bundleId: 11285685
+url: https://emmanueldogbey.shinyapps.io/distribution-list-app/
+version: 1
